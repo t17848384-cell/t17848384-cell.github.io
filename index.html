@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ding Junxuan · Spatial Audio &amp; Accessibility</title>
+<meta name="description" content="Junxuan, a CS student at Nanjing University, builds tools that let you see where a sound is coming from. 南京大学计算机，空间音频与无障碍。">
+<style>
+  :root{
+    --bg:#050d1f; --bg2:#0a1e41; --card:#0b1a36; --card-border:#1c3560;
+    --text:#e8f0ff; --muted:#9db4d8; --accent:#38d6f5; --accent2:#6ea8ff;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    background:radial-gradient(1100px 520px at 50% -120px,#123a7d 0%,var(--bg2) 45%,var(--bg) 100%);
+    min-height:100vh; line-height:1.65;
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:28px 20px 56px}
+  .banner{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--card-border)}
+  h1{font-size:clamp(28px,5vw,42px);line-height:1.2;margin:34px 0 14px}
+  .lede{font-size:17px;color:var(--text);margin:0 0 8px}
+  .lede-zh{font-size:16px;color:var(--muted);margin:0 0 6px}
+  h2{font-size:20px;margin:40px 0 16px;color:var(--accent)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media (max-width:640px){.grid{grid-template-columns:1fr}}
+  .card{
+    display:block;text-decoration:none;color:inherit;
+    background:linear-gradient(160deg,var(--card),#08142c);
+    border:1px solid var(--card-border);border-radius:14px;padding:20px;
+    transition:border-color .15s ease,transform .15s ease;
+  }
+  .card:hover{border-color:var(--accent);transform:translateY(-2px)}
+  .card h3{margin:0 0 4px;font-size:17px;color:#fff}
+  .tag{font-size:13px;color:var(--accent2);margin:0 0 10px}
+  .card p{margin:0;font-size:15px;color:var(--muted)}
+  .gh{
+    display:inline-block;margin-top:36px;padding:10px 20px;border-radius:999px;
+    border:1px solid var(--accent);color:var(--accent);text-decoration:none;font-size:15px;
+  }
+  .gh:hover{background:rgba(56,214,245,.12)}
+  footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--card-border);
+    font-size:13px;color:var(--muted)}
+  footer a{color:var(--accent2);text-decoration:none}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <img class="banner" src="https://raw.githubusercontent.com/t17848384-cell/t17848384-cell/main/assets/sound-field.svg"
+       alt="Ding Junxuan · Computer Science at Nanjing University · Spatial Audio">
+
+  <h1>Where did that sound come from?</h1>
+  <p class="lede">I&rsquo;m Junxuan, a CS student at Nanjing University. I build tools that let you see where a sound is coming from without looking away from what you&rsquo;re doing.</p>
+  <p class="lede-zh">我在南京大学读计算机，最近在研究怎么让人用余光就能看出声音从哪边传来。</p>
+
+  <h2>Spatial audio · 空间音频</h2>
+  <div class="grid">
+    <a class="card" href="https://github.com/t17848384-cell/FairyStereoDirection">
+      <h3>Fairy.StereoDirection</h3>
+      <p class="tag">Windows · C#</p>
+      <p>When a sound comes from your left, the left side of a 360&deg; ring lights up in Xbox Game Bar. This can help if you hear better in one ear than the other.</p>
+    </a>
+    <a class="card" href="https://github.com/t17848384-cell/stereo-spatial-analyzer">
+      <h3>stereo-spatial-analyzer</h3>
+      <p class="tag">Python · NumPy</p>
+      <p>This library separates overlapping sounds and estimates the direction of each one using just two audio channels.</p>
+    </a>
+  </div>
+
+  <h2>Beyond audio</h2>
+  <div class="grid">
+    <a class="card" href="https://github.com/t17848384-cell/STS2-OnlineDualControl">
+      <h3>OnlineDualControl</h3>
+      <p class="tag">Slay the Spire 2 mod</p>
+      <p>Play two characters in <em>Slay the Spire 2</em> co-op and press <code>Tab</code> to switch between them.</p>
+    </a>
+    <a class="card" href="https://github.com/t17848384-cell/hyytiala-smear-analysis">
+      <h3>Hyyti&auml;l&auml; forest observations</h3>
+      <p class="tag">Jupyter notebook</p>
+      <p>Explore how summer light relates to forest carbon uptake and compare winter winds across five years in a Jupyter notebook.</p>
+    </a>
+  </div>
+
+  <a class="gh" href="https://github.com/t17848384-cell">GitHub · @t17848384-cell</a>
+
+  <footer>
+    Ding Junxuan · Computer Science at Nanjing University · Spatial audio and accessibility<br>
+    Source of this page: <a href="https://github.com/t17848384-cell/t17848384-cell.github.io">t17848384-cell.github.io</a>
+  </footer>
+</main>
+</body>
+</html>
