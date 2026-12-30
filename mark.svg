@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" role="img"><title>Ding Junxuan</title><defs>
+  <linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#071326"/><stop offset="1" stop-color="#0a1e41"/></linearGradient>
+  <radialGradient id="air"><stop stop-color="#084795" stop-opacity=".74"/><stop offset="1" stop-color="#073276" stop-opacity="0"/></radialGradient>
+  <radialGradient id="spot"><stop stop-color="#59fff9" stop-opacity=".72"/><stop offset=".21" stop-color="#1deef5" stop-opacity=".45"/><stop offset="1" stop-color="#21d0ff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="ribbon" x1="0" y1=".85" x2="1" y2=".1"><stop stop-color="#7776ff"/><stop offset=".33" stop-color="#367eff"/><stop offset=".66" stop-color="#0dc6ff"/><stop offset=".94" stop-color="#7affeb"/></linearGradient>
+  <linearGradient id="fade"><stop stop-color="#3965c9" stop-opacity="0"/><stop offset=".4" stop-color="#468dff" stop-opacity=".45"/><stop offset="1" stop-color="#5ceaff" stop-opacity=".08"/></linearGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".95" fill="#a7d8ff" opacity=".17"/></pattern>
+  <clipPath id="border"><rect width="1200" height="330" rx="19"/></clipPath>
+</defs><rect width="400" height="400" rx="96" fill="url(#bg)"/>
+<circle cx="200" cy="200" r="204" fill="url(#air)"/>
+<g transform="translate(200 200)" fill="none" stroke-linecap="round">
+<circle r="145" stroke="#62b9ff" stroke-width="4" opacity=".52"/>
+<path d="M-136 49 A145 145 0 0 0 134 55 M-130 -64 A145 145 0 0 1 68 -128" stroke="url(#ribbon)" stroke-width="13"/>
+<path d="M-87 -18v36M-52 -54v108M-17 -87v174M18 -29v58M53 -61v122M88 -18v36" stroke="url(#ribbon)" stroke-width="20"/>
+<circle cx="110" cy="-95" r="43" fill="url(#spot)"/><circle cx="110" cy="-95" r="19" fill="#99fff1"/>
+</g></svg>

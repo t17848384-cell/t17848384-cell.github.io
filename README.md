@@ -1,8 +1,7 @@
-# t17848384-cell.github.io
+# Ding Junxuan · Spatial audio and accessibility
 
-Personal site of Ding Junxuan — spatial audio and accessibility, Nanjing University.
+[Portfolio](https://yizhiqianxingzhe.me/) · [中文](https://yizhiqianxingzhe.me/?lang=zh) · [GitHub](https://github.com/t17848384-cell)
 
-Live at https://yizhiqianxingzhe.me/ · Profile: https://github.com/t17848384-cell
+Static GitHub Pages site with no build step or third-party scripts. Open `index.html` locally or run `python -m http.server 8000` here.
 
-`index.html` is a single self-contained page (inline CSS, no external dependencies
-besides the banner image referenced from the profile repository).
+Drag the dot, tap the dial or use the arrow keys. The demo pans a generated mono pulse with `pan = sin(azimuth)`. It does not read the microphone or run the localization engine. Compare 45° and 135° in the notes. Use the print button for a compact project résumé.
